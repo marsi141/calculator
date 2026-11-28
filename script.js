@@ -1,8 +1,9 @@
 const display=document.getElementById("display");
 const buttons=document.querySelectorAll("button");
+
 let string="";
 let arr=Array.from(buttons);
-
+let rn;
 arr.forEach(button =>{
 
     button.addEventListener("click", (e)=>{
@@ -35,3 +36,16 @@ arr.forEach(button =>{
 
 
     });
+
+   const random=document.getElementById("random");
+
+        random.onclick=function (){
+
+            rn=Math.floor(Math.random()*100)+1;
+            console.log(rn);
+            display.value=rn;
+            string="";
+
+
+        }
+    
