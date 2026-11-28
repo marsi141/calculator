@@ -1,8 +1,13 @@
+html {
+  font-family: "Agrave Pro", cursive;
+  font-optical-sizing: auto;
+}
+
  body{
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: #737373;
+    background-color: #c2c2c2;
    
  }
 #calculator{
@@ -50,12 +55,13 @@ button{
     width: 100%;
     height: 160px;
     background-color: #424242;
-    color: #000000;
-    font-size: 30px;
+    color: #ffffff;
+    font-size: 50px;
     text-align: right;
     padding: 0 20px;
     box-sizing: border-box;
     border-radius: 15px;
+    
 }
 .operator{
     background-color: #9a5a00;
