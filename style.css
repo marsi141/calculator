@@ -1,7 +1,4 @@
-html {
-  font-family: "Agrave Pro", cursive;
-  font-optical-sizing: auto;
-}
+
 
  body{
     display: flex;
@@ -95,3 +92,31 @@ button{
     background-color: #001c59;
 }
 
+#history{
+    
+    color: white;
+    box-shadow: black;
+    margin-left: 150px;
+    margin-top: 250px;
+    font-size: 2em;
+    border:2px solid #a9b6c9 ;
+    padding:  10px 20px;
+    border-radius: 10px;
+    
+
+}
+#history-list{
+    width: 100%;
+    padding: 10px 20px;
+}
+#clear{
+    all:revert;
+    cursor: pointer;
+    padding: 10px 15px;
+    font-size: 1em;
+    border-radius: 10px;
+}
+#clear:hover{
+
+    background-color: #9b9da2;
+}
