@@ -7,20 +7,19 @@ html {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: #c2c2c2;
+    background-color: #27303f;
    
  }
 #calculator{
     width: 480px;
     height: 700px;
-    background-color: #000000;
-    border-radius: 15px;
+    background-color: #14171c;
     box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
     display: flex;
     flex-direction: column;
      align-items: center;
     justify-content: center;
-    border-radius: 10px;
+    border-radius: 25px;
 }
 
 button:hover{
@@ -54,19 +53,26 @@ button{
 #display{
     width: 100%;
     height: 160px;
-    background-color: #424242;
-    color: #ffffff;
+    background-color: #0b0d10;
+    color: #f8fafc;
     font-size: 50px;
     text-align: right;
     padding: 0 20px;
     box-sizing: border-box;
-    border-radius: 15px;
+    border-radius: 30px;
     
 }
 .operator{
-    background-color: #9a5a00;
+    background-color: #f59e0b;
 }
 .operator:hover{
     background-color: #b36b00;
     
+}
+.slate{
+
+    color: #ffffff;
+}
+.gray{
+    background-color: #4b5262
 }
